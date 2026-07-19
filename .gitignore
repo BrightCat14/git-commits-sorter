@@ -1,0 +1,10 @@
+.env
+catboost_info
+__pycache__
+dataset.jsonl
+commits.jsonl
+progress.json
+model.joblib
+.venv
+venv
+*.tmp
